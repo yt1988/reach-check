@@ -63,11 +63,14 @@ test("the fields show what will be checked as soon as the target is read", () =>
   // what goes back into the field: the bare host, bracketed only for IPv6
   assert.equal(shownHost("example.com"), "example.com");
   assert.equal(shownHost("2001:db8::1"), "[2001:db8::1]");
-  // read on paste, on leaving the field and on submit; a port typed there is kept
+  // read on paste, on leaving the field and on submit; a target that names a port writes it over what the field held
   assert.match(app, /addEventListener\("paste", \(\) => setTimeout\(normalizeTargets, 0\)\)/);
   assert.match(app, /addEventListener\("blur", \(\) => normalizeTargets\(\)\)/);
   assert.match(app, /function start\(\) \{\n  normalizeTargets\(\)/);
-  assert.match(app, /cur === autoPort/);
+  assert.match(app, /if \(port && pb\.value\.trim\(\) !== port\)/);
+  // an http URL without a port means 80, an https one 443: the field says so, rather than keeping whatever was there
+  assert.match(app, /p\.scheme === "https" \? "443" : p\.scheme === "http" \? "80"/);
+  assert.ok(!app.includes("autoPort"), "a pasted target's port must win over a port left from an earlier target");
 });
 
 test("a result link can name our servers' verdicts, so its preview title is built", () => {

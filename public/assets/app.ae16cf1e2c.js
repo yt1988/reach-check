@@ -626,7 +626,6 @@
     document.addEventListener("pointerdown", (e) => {
       if (!e.target.closest(".combo")) portOpen(false);
     });
-    let autoPort = "";
     const shownHost = (h) => isV6(h) ? `[${h}]` : h;
     function targetReading(text2, hostname) {
       const s = text2.trim();
@@ -643,14 +642,13 @@
       const box = $("target"), r = targetReading(box.value, location.hostname);
       const p = r.text ? parseTarget(r.text) : null;
       if (!p) return false;
-      const host = shownHost(p.host), port = p.explicit ? String(p.port) : r.port;
+      const host = shownHost(p.host), port = p.explicit ? String(p.port) : r.port || (p.scheme === "https" ? "443" : p.scheme === "http" ? "80" : "");
       if (box.value !== host) {
         box.value = host;
         if (document.activeElement === box) box.setSelectionRange(host.length, host.length);
       }
-      const pb = $("port"), cur = pb.value.trim();
-      if (port && (!cur || cur === autoPort)) {
-        autoPort = port;
+      const pb = $("port");
+      if (port && pb.value.trim() !== port) {
         pb.value = port;
         pb.dispatchEvent(new Event("input"));
       }

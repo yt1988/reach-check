@@ -278,7 +278,8 @@ document.addEventListener("pointerdown", e => { if (!e.target.closest(".combo"))
 // host, with its port beside it, so what will be checked is visible at once. Read on paste, when the field loses focus,
 // and again on submit; never on each keystroke, which would rewrite "https://" while it is being typed. A reading that
 // fails changes nothing, so the message on submit can explain a target it can't read.
-let autoPort = "";   // the last port this reading wrote into the field: a port the visitor typed is never overwritten
+// A target that names a port writes it over whatever the field held: the new target replaces the old one, port and all.
+// A port typed afterwards stays, because every later reading sees a bare host and has no port to write.
 const shownHost = h => isV6(h) ? `[${h}]` : h;
 // A field's reading: our own link (?t=…, as "ask a friend" makes) names its target in t and its port in p
 function targetReading(text, hostname) {
@@ -291,14 +292,16 @@ function normalizeTargets() {
   const box = $("target"), r = targetReading(box.value, location.hostname);
   const p = r.text ? parseTarget(r.text) : null;
   if (!p) return false;
-  const host = shownHost(p.host), port = p.explicit ? String(p.port) : r.port;
+  // a port the target names wins; otherwise a scheme says which port it means (https 443, http 80) and the field shows
+  // it, so nothing behind the page gets to disagree with what was pasted
+  const host = shownHost(p.host), port = p.explicit ? String(p.port) : r.port || (p.scheme === "https" ? "443" : p.scheme === "http" ? "80" : "");
   if (box.value !== host) {
     box.value = host;
     if (document.activeElement === box) box.setSelectionRange(host.length, host.length);
   }
-  const pb = $("port"), cur = pb.value.trim();
-  if (port && (!cur || cur === autoPort)) {
-    autoPort = port; pb.value = port; pb.dispatchEvent(new Event("input"));
+  const pb = $("port");
+  if (port && pb.value.trim() !== port) {
+    pb.value = port; pb.dispatchEvent(new Event("input"));
   }
   return true;
 }
