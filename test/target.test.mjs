@@ -70,6 +70,10 @@ test("the fields show what will be checked as soon as the target is read", () =>
   assert.match(app, /if \(port && pb\.value\.trim\(\) !== port\)/);
   // an http URL without a port means 80, an https one 443: the field says so, rather than keeping whatever was there
   assert.match(app, /p\.scheme === "https" \? "443" : p\.scheme === "http" \? "80"/);
+  // the field shows a bare host, so the scheme is kept beside it: the check and an invite link still speak it
+  assert.match(app, /let seenScheme = ""/);
+  assert.match(app, /tg\.scheme = tg\.scheme \|\| seenScheme/);
+  assert.match(app, /tg\.scheme \? tg\.scheme \+ ":\/\/" : ""/);
   assert.ok(!app.includes("autoPort"), "a pasted target's port must win over a port left from an earlier target");
 });
 

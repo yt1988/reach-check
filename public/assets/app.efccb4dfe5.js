@@ -626,6 +626,7 @@
     document.addEventListener("pointerdown", (e) => {
       if (!e.target.closest(".combo")) portOpen(false);
     });
+    let seenScheme = "";
     const shownHost = (h) => isV6(h) ? `[${h}]` : h;
     function targetReading(text2, hostname) {
       const s = text2.trim();
@@ -652,10 +653,14 @@
         pb.value = port;
         pb.dispatchEvent(new Event("input"));
       }
+      if (p.scheme) seenScheme = p.scheme;
       return true;
     }
     $("target").addEventListener("paste", () => setTimeout(normalizeTargets, 0));
     $("target").addEventListener("blur", () => normalizeTargets());
+    $("target").addEventListener("input", (e) => {
+      if (e.isTrusted) seenScheme = "";
+    });
     let quota = null;
     async function loadQuota() {
       try {
@@ -721,6 +726,7 @@
         $("portNote").textContent = t("bad_port");
         return;
       }
+      tg.scheme = tg.scheme || seenScheme;
       tg.raw = raw;
       if (!tg.port) tg.port = +boxed || (tg.scheme === "https" ? 443 : tg.scheme === "http" ? 80 : (preset == null ? void 0 : preset.port) || 443);
       $("portNote").textContent = preset ? presetName(preset) : "";
@@ -1463,7 +1469,7 @@
     });
     let recv = null;
     function showOut(tg) {
-      inviteUrl = `${location.origin}${D.paths.en}?t=${encodeURIComponent(tg.raw)}&p=${tg.port}&from=friend`;
+      inviteUrl = `${location.origin}${D.paths.en}?t=${encodeURIComponent((tg.scheme ? tg.scheme + "://" : "") + tg.raw)}&p=${tg.port}&from=friend`;
     }
     function pack2(s) {
       var _a;
@@ -1677,6 +1683,7 @@
         $("target").value = state.t.raw;
         $("port").value = state.t.port;
         $("ipv").value = state.ipv;
+        seenScheme = state.t.scheme || "";
         $("proto").value = "tcp";
         $("port").dispatchEvent(new Event("input"));
         $("verdict").hidden = $("table").hidden = false;

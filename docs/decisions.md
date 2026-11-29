@@ -87,8 +87,10 @@ code does; this says why, so that nobody re-runs an experiment that already fail
   on submit explains it. A target that names a port writes it into the port field over whatever was there — a new
   target replaces the old one, port and all — and one with a scheme but no port writes that scheme's port (https 443,
   http 80), so the field never disagrees with what was pasted; a bare host writes no port and a port typed afterwards
-  stays, since every later reading of a bare host has no port to write. A URL of our own with `?t=` (an "ask a
-  friend" link) is read as the target it names, with its `p` as the port.
+  stays, since every later reading of a bare host has no port to write. The field shows a bare host, so the scheme the
+  target came with is kept beside it: the check speaks it (an `https` URL on an odd port is still measured over
+  HTTPS), and an "ask a friend" link carries it in `t`. A URL of our own with `?t=` is read as the target it names,
+  with its `p` as the port.
 - **The addresses behind a name are the ones the run measured**: the probes' `resolvedAddress` and our servers'
   `addrs`, never a second resolver, so the panel under the table's heading names exactly the addresses that were
   tried, and every row shows the address it used. Each is read on one line — flag, country, network, address, parted by

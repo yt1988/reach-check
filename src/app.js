@@ -280,6 +280,9 @@ document.addEventListener("pointerdown", e => { if (!e.target.closest(".combo"))
 // fails changes nothing, so the message on submit can explain a target it can't read.
 // A target that names a port writes it over whatever the field held: the new target replaces the old one, port and all.
 // A port typed afterwards stays, because every later reading sees a bare host and has no port to write.
+// The field shows the bare host, so the scheme it was pasted with is kept here: the check still knows whether to speak
+// HTTPS or HTTP, and an "ask a friend" link carries it. Typing in the field drops it — that text is the visitor's.
+let seenScheme = "";
 const shownHost = h => isV6(h) ? `[${h}]` : h;
 // A field's reading: our own link (?t=…, as "ask a friend" makes) names its target in t and its port in p
 function targetReading(text, hostname) {
@@ -303,10 +306,14 @@ function normalizeTargets() {
   if (port && pb.value.trim() !== port) {
     pb.value = port; pb.dispatchEvent(new Event("input"));
   }
+  // a reading of the host this page already wrote has no scheme of its own; keep the one the target came with. A new
+  // text from the visitor clears it (see the input listener), so a bare host pasted next doesn't inherit it.
+  if (p.scheme) seenScheme = p.scheme;
   return true;
 }
 $("target").addEventListener("paste", () => setTimeout(normalizeTargets, 0));
 $("target").addEventListener("blur", () => normalizeTargets());
+$("target").addEventListener("input", e => { if (e.isTrusted) seenScheme = ""; });   // the visitor's own text, not a reading's
 
 // The outside check's allowance, as last read: the check still runs when it is short, from our servers alone
 // (see start() and gp_skip), so the button is never disabled for it.
@@ -354,6 +361,7 @@ function start() {
   if (!tg) { $("portNote").textContent = t("bad_target"); return; }
   // the target's own port is in the field by now, unless a port typed there was kept; the field is the port from here
   if (!tg.explicit && boxed && !(/^\d{1,5}$/.test(boxed) && +boxed >= 1 && +boxed <= 65535)) { $("portNote").textContent = t("bad_port"); return; }
+  tg.scheme = tg.scheme || seenScheme;      // the field shows a bare host; the scheme it was read from still counts
   tg.raw = raw;
   if (!tg.port) tg.port = +boxed || (tg.scheme === "https" ? 443 : tg.scheme === "http" ? 80 : preset?.port || 443);
   $("portNote").textContent = preset ? presetName(preset) : "";
@@ -984,7 +992,8 @@ $("regions").addEventListener("click", async e => {
 // ---------- share: the result in a link (src/code.mjs), a card, and someone else's result shown back ----------
 
 let recv = null;
-function showOut(tg) { inviteUrl = `${location.origin}${D.paths.en}?t=${encodeURIComponent(tg.raw)}&p=${tg.port}&from=friend`; }
+// a link that names the target as it was read, scheme and all, so the friend's page checks it the same way
+function showOut(tg) { inviteUrl = `${location.origin}${D.paths.en}?t=${encodeURIComponent((tg.scheme ? tg.scheme + "://" : "") + tg.raw)}&p=${tg.port}&from=friend`; }
 
 // What the page showed, compactly. Never the visitor's own IP.
 function pack(s) {
@@ -1137,6 +1146,7 @@ if (sp) {
     if (!o) return;
     state = unpack(o);
     $("target").value = state.t.raw; $("port").value = state.t.port; $("ipv").value = state.ipv;
+    seenScheme = state.t.scheme || "";       // a re-check of this target speaks the protocol it was checked with
     $("proto").value = "tcp"; $("port").dispatchEvent(new Event("input"));
     $("verdict").hidden = $("table").hidden = false; showOut(state.t);
     drawRegions(); drawVerdict(); showPing(state);
