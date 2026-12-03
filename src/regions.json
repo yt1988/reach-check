@@ -1,96 +1,100 @@
 {
-  "version": "2026-11-24",
-  "generated_at": "2026-11-24T02:55:46.809Z",
+  "version": "2026-12-03",
+  "generated_at": "2026-12-03T04:19:10.733Z",
   "source": "https://api.globalping.io/v1/probes",
   "min_probes": 3,
-  "total_probes": 5620,
+  "total_probes": 5649,
   "continents": [
     {
       "code": "EU",
       "name": "Europe",
-      "probes": 2652,
+      "probes": 2659,
       "countries": [
         {
           "cc": "DE",
-          "probes": 571,
-          "cities": 60,
+          "probes": 589,
+          "cities": 62,
           "city_list": [
             {
               "city": "Frankfurt",
-              "probes": 237
+              "probes": 242
             },
             {
               "city": "Nuremberg",
-              "probes": 100
+              "probes": 99
             },
             {
               "city": "Falkenstein",
-              "probes": 89
+              "probes": 95
             },
             {
               "city": "Berlin",
-              "probes": 26
+              "probes": 25
             },
             {
               "city": "Dusseldorf",
-              "probes": 20
-            },
-            {
-              "city": "Hamburg",
-              "probes": 10
+              "probes": 19
             },
             {
               "city": "Karlsruhe",
+              "probes": 13
+            },
+            {
+              "city": "Hamburg",
               "probes": 9
             },
             {
               "city": "Munich",
-              "probes": 8
+              "probes": 7
+            },
+            {
+              "city": "Koln",
+              "probes": 5
             },
             {
               "city": "Limburg an der Lahn",
               "probes": 5
-            },
-            {
-              "city": "Aachen",
-              "probes": 4
             }
           ],
-          "asns": 142,
-          "eyeball": 89
+          "asns": 149,
+          "eyeball": 129
         },
         {
           "cc": "NL",
-          "probes": 393,
-          "cities": 64,
+          "probes": 383,
+          "cities": 66,
           "city_list": [
             {
               "city": "Amsterdam",
-              "probes": 245
+              "probes": 232
             },
             {
               "city": "Maastricht",
-              "probes": 17
+              "probes": 18
             },
             {
               "city": "Rotterdam",
-              "probes": 17
+              "probes": 15
             },
             {
               "city": "Zwolle",
               "probes": 7
             },
             {
-              "city": "Almere Stad",
-              "probes": 6
-            },
-            {
               "city": "Dronten",
               "probes": 6
             },
             {
-              "city": "Eygelshoven",
+              "city": "Groningen",
               "probes": 6
+            },
+            {
+              "city": "Lelystad",
+              "probes": 6
+            },
+            {
+              "city": "Almere Stad",
+              "probes": 5
             },
             {
               "city": "Eindhoven",
@@ -99,46 +103,46 @@
             {
               "city": "Enschede",
               "probes": 5
-            },
-            {
-              "city": "Groningen",
-              "probes": 5
             }
           ],
-          "asns": 137,
-          "eyeball": 114
+          "asns": 142,
+          "eyeball": 129
         },
         {
           "cc": "GB",
           "probes": 211,
-          "cities": 46,
+          "cities": 47,
           "city_list": [
             {
               "city": "London",
-              "probes": 119
+              "probes": 120
             },
             {
               "city": "Manchester",
-              "probes": 13
+              "probes": 12
             },
             {
               "city": "Coventry",
-              "probes": 9
+              "probes": 8
             },
             {
               "city": "Birmingham",
-              "probes": 6
+              "probes": 5
+            },
+            {
+              "city": "Slough",
+              "probes": 5
             },
             {
               "city": "Maidenhead",
               "probes": 4
             },
             {
-              "city": "Wolverhampton",
+              "city": "Portsmouth",
               "probes": 4
             },
             {
-              "city": "Brighton",
+              "city": "Bournemouth",
               "probes": 3
             },
             {
@@ -146,29 +150,25 @@
               "probes": 3
             },
             {
-              "city": "Leeds",
-              "probes": 3
-            },
-            {
-              "city": "Portsmouth",
+              "city": "Nottingham",
               "probes": 3
             }
           ],
-          "asns": 92,
-          "eyeball": 75
+          "asns": 93,
+          "eyeball": 80
         },
         {
           "cc": "FR",
-          "probes": 192,
-          "cities": 30,
+          "probes": 197,
+          "cities": 32,
           "city_list": [
             {
               "city": "Paris",
-              "probes": 68
+              "probes": 67
             },
             {
               "city": "Roubaix",
-              "probes": 33
+              "probes": 35
             },
             {
               "city": "Lauterbourg",
@@ -176,7 +176,7 @@
             },
             {
               "city": "Marseille",
-              "probes": 14
+              "probes": 15
             },
             {
               "city": "Dunkirk",
@@ -192,32 +192,32 @@
             },
             {
               "city": "Lyon",
-              "probes": 4
-            },
-            {
-              "city": "Reims",
-              "probes": 3
+              "probes": 5
             },
             {
               "city": "Besancon",
               "probes": 2
+            },
+            {
+              "city": "Lille",
+              "probes": 2
             }
           ],
-          "asns": 50,
-          "eyeball": 42
+          "asns": 54,
+          "eyeball": 55
         },
         {
           "cc": "RU",
-          "probes": 174,
-          "cities": 27,
+          "probes": 173,
+          "cities": 28,
           "city_list": [
             {
               "city": "Moscow",
-              "probes": 110
+              "probes": 109
             },
             {
               "city": "Saint Petersburg",
-              "probes": 19
+              "probes": 20
             },
             {
               "city": "Novosibirsk",
@@ -225,10 +225,6 @@
             },
             {
               "city": "Obninsk",
-              "probes": 3
-            },
-            {
-              "city": "Ufa",
               "probes": 3
             },
             {
@@ -240,32 +236,40 @@
               "probes": 2
             },
             {
-              "city": "Novokuznetsk",
-              "probes": 2
-            },
-            {
               "city": "Orenburg",
               "probes": 2
             },
             {
               "city": "Taganrog",
               "probes": 2
+            },
+            {
+              "city": "Tambov",
+              "probes": 2
+            },
+            {
+              "city": "Tomsk",
+              "probes": 2
             }
           ],
-          "asns": 102,
-          "eyeball": 38
+          "asns": 96,
+          "eyeball": 36
         },
         {
           "cc": "FI",
-          "probes": 106,
-          "cities": 4,
+          "probes": 107,
+          "cities": 5,
           "city_list": [
             {
               "city": "Helsinki",
-              "probes": 101
+              "probes": 100
             },
             {
               "city": "Lappeenranta",
+              "probes": 2
+            },
+            {
+              "city": "Tampere",
               "probes": 2
             },
             {
@@ -273,21 +277,21 @@
               "probes": 2
             },
             {
-              "city": "Tampere",
+              "city": "Jakobstad",
               "probes": 1
             }
           ],
-          "asns": 23,
-          "eyeball": 5
+          "asns": 24,
+          "eyeball": 4
         },
         {
           "cc": "PL",
-          "probes": 102,
-          "cities": 16,
+          "probes": 105,
+          "cities": 20,
           "city_list": [
             {
               "city": "Warsaw",
-              "probes": 60
+              "probes": 58
             },
             {
               "city": "Lodz",
@@ -295,15 +299,15 @@
             },
             {
               "city": "Gdansk",
-              "probes": 8
+              "probes": 9
             },
             {
               "city": "Krakow",
-              "probes": 4
+              "probes": 5
             },
             {
               "city": "Wroclaw",
-              "probes": 4
+              "probes": 3
             },
             {
               "city": "Gostynin",
@@ -314,29 +318,29 @@
               "probes": 2
             },
             {
+              "city": "Bydgoszcz",
+              "probes": 1
+            },
+            {
               "city": "Bytom",
               "probes": 1
             },
             {
               "city": "Chojnice",
               "probes": 1
-            },
-            {
-              "city": "Czestochowa",
-              "probes": 1
             }
           ],
-          "asns": 58,
-          "eyeball": 43
+          "asns": 61,
+          "eyeball": 47
         },
         {
           "cc": "SE",
-          "probes": 95,
-          "cities": 16,
+          "probes": 89,
+          "cities": 14,
           "city_list": [
             {
               "city": "Stockholm",
-              "probes": 69
+              "probes": 65
             },
             {
               "city": "Malmo",
@@ -375,21 +379,70 @@
               "probes": 1
             }
           ],
-          "asns": 40,
+          "asns": 42,
           "eyeball": 24
         },
         {
+          "cc": "ES",
+          "probes": 68,
+          "cities": 18,
+          "city_list": [
+            {
+              "city": "Madrid",
+              "probes": 36
+            },
+            {
+              "city": "Barcelona",
+              "probes": 9
+            },
+            {
+              "city": "Logrono",
+              "probes": 4
+            },
+            {
+              "city": "Sevilla",
+              "probes": 3
+            },
+            {
+              "city": "Laredo",
+              "probes": 2
+            },
+            {
+              "city": "Malaga",
+              "probes": 2
+            },
+            {
+              "city": "Alcantarilla",
+              "probes": 1
+            },
+            {
+              "city": "Anguciana",
+              "probes": 1
+            },
+            {
+              "city": "Bilbao",
+              "probes": 1
+            },
+            {
+              "city": "Castello de la Plana",
+              "probes": 1
+            }
+          ],
+          "asns": 33,
+          "eyeball": 34
+        },
+        {
           "cc": "IT",
-          "probes": 69,
+          "probes": 67,
           "cities": 24,
           "city_list": [
             {
               "city": "Milan",
-              "probes": 33
+              "probes": 30
             },
             {
               "city": "Rome",
-              "probes": 6
+              "probes": 5
             },
             {
               "city": "Palermo",
@@ -416,123 +469,25 @@
               "probes": 2
             },
             {
-              "city": "Bologna",
-              "probes": 1
+              "city": "Parma",
+              "probes": 2
             },
             {
-              "city": "Brescia",
-              "probes": 1
+              "city": "Salerno",
+              "probes": 2
             }
           ],
-          "asns": 36,
+          "asns": 34,
           "eyeball": 28
         },
         {
-          "cc": "RO",
-          "probes": 69,
-          "cities": 11,
-          "city_list": [
-            {
-              "city": "Bucharest",
-              "probes": 31
-            },
-            {
-              "city": "Oradea",
-              "probes": 14
-            },
-            {
-              "city": "Timisoara",
-              "probes": 8
-            },
-            {
-              "city": "Iasi",
-              "probes": 5
-            },
-            {
-              "city": "Constanta",
-              "probes": 3
-            },
-            {
-              "city": "Cluj-Napoca",
-              "probes": 2
-            },
-            {
-              "city": "Navodari",
-              "probes": 2
-            },
-            {
-              "city": "Brasov",
-              "probes": 1
-            },
-            {
-              "city": "Galati",
-              "probes": 1
-            },
-            {
-              "city": "Giurgiu",
-              "probes": 1
-            }
-          ],
-          "asns": 23,
-          "eyeball": 16
-        },
-        {
-          "cc": "ES",
-          "probes": 65,
-          "cities": 17,
-          "city_list": [
-            {
-              "city": "Madrid",
-              "probes": 35
-            },
-            {
-              "city": "Barcelona",
-              "probes": 9
-            },
-            {
-              "city": "Logrono",
-              "probes": 4
-            },
-            {
-              "city": "Sevilla",
-              "probes": 3
-            },
-            {
-              "city": "Malaga",
-              "probes": 2
-            },
-            {
-              "city": "Alcantarilla",
-              "probes": 1
-            },
-            {
-              "city": "Anguciana",
-              "probes": 1
-            },
-            {
-              "city": "Bilbao",
-              "probes": 1
-            },
-            {
-              "city": "Castello de la Plana",
-              "probes": 1
-            },
-            {
-              "city": "Castro-Urdiales",
-              "probes": 1
-            }
-          ],
-          "asns": 33,
-          "eyeball": 22
-        },
-        {
           "cc": "CH",
-          "probes": 63,
-          "cities": 10,
+          "probes": 66,
+          "cities": 12,
           "city_list": [
             {
               "city": "Zurich",
-              "probes": 38
+              "probes": 40
             },
             {
               "city": "Geneva",
@@ -540,14 +495,14 @@
             },
             {
               "city": "Bern",
-              "probes": 5
+              "probes": 4
             },
             {
               "city": "Lausanne",
               "probes": 4
             },
             {
-              "city": "Luzern",
+              "city": "Lugano",
               "probes": 2
             },
             {
@@ -563,7 +518,7 @@
               "probes": 1
             },
             {
-              "city": "Lugano",
+              "city": "Luzern",
               "probes": 1
             },
             {
@@ -571,8 +526,57 @@
               "probes": 1
             }
           ],
-          "asns": 26,
-          "eyeball": 16
+          "asns": 27,
+          "eyeball": 23
+        },
+        {
+          "cc": "RO",
+          "probes": 66,
+          "cities": 11,
+          "city_list": [
+            {
+              "city": "Bucharest",
+              "probes": 32
+            },
+            {
+              "city": "Oradea",
+              "probes": 11
+            },
+            {
+              "city": "Timisoara",
+              "probes": 8
+            },
+            {
+              "city": "Iasi",
+              "probes": 5
+            },
+            {
+              "city": "Constanta",
+              "probes": 3
+            },
+            {
+              "city": "Navodari",
+              "probes": 2
+            },
+            {
+              "city": "Brasov",
+              "probes": 1
+            },
+            {
+              "city": "Cluj-Napoca",
+              "probes": 1
+            },
+            {
+              "city": "Galati",
+              "probes": 1
+            },
+            {
+              "city": "Ploiesti",
+              "probes": 1
+            }
+          ],
+          "asns": 23,
+          "eyeball": 18
         },
         {
           "cc": "AT",
@@ -581,11 +585,11 @@
           "city_list": [
             {
               "city": "Vienna",
-              "probes": 39
+              "probes": 38
             },
             {
               "city": "Graz",
-              "probes": 4
+              "probes": 5
             },
             {
               "city": "Feldkirch",
@@ -620,13 +624,13 @@
               "probes": 1
             }
           ],
-          "asns": 28,
-          "eyeball": 17
+          "asns": 27,
+          "eyeball": 21
         },
         {
           "cc": "PT",
-          "probes": 48,
-          "cities": 17,
+          "probes": 49,
+          "cities": 19,
           "city_list": [
             {
               "city": "Lisbon",
@@ -649,10 +653,6 @@
               "probes": 2
             },
             {
-              "city": "Torres Novas",
-              "probes": 2
-            },
-            {
               "city": "Barreiro",
               "probes": 1
             },
@@ -665,38 +665,46 @@
               "probes": 1
             },
             {
+              "city": "Loures",
+              "probes": 1
+            },
+            {
               "city": "Monsanto",
               "probes": 1
             }
           ],
           "asns": 18,
-          "eyeball": 34
+          "eyeball": 35
         },
         {
           "cc": "BG",
           "probes": 42,
-          "cities": 2,
+          "cities": 3,
           "city_list": [
             {
               "city": "Sofia",
-              "probes": 40
+              "probes": 39
             },
             {
               "city": "Dobrich",
               "probes": 2
+            },
+            {
+              "city": "Plovdiv",
+              "probes": 1
             }
           ],
-          "asns": 23,
-          "eyeball": 5
+          "asns": 22,
+          "eyeball": 7
         },
         {
           "cc": "NO",
-          "probes": 32,
+          "probes": 34,
           "cities": 10,
           "city_list": [
             {
               "city": "Sandefjord",
-              "probes": 16
+              "probes": 17
             },
             {
               "city": "Oslo",
@@ -704,7 +712,7 @@
             },
             {
               "city": "Stavanger",
-              "probes": 2
+              "probes": 3
             },
             {
               "city": "Bergen",
@@ -736,27 +744,27 @@
             }
           ],
           "asns": 11,
-          "eyeball": 6
+          "eyeball": 9
         },
         {
           "cc": "CZ",
           "probes": 31,
-          "cities": 9,
+          "cities": 10,
           "city_list": [
             {
               "city": "Prague",
-              "probes": 18
-            },
-            {
-              "city": "Ceske Budejovice",
-              "probes": 3
-            },
-            {
-              "city": "Ostrava",
-              "probes": 3
+              "probes": 19
             },
             {
               "city": "Brno",
+              "probes": 2
+            },
+            {
+              "city": "Ceske Budejovice",
+              "probes": 2
+            },
+            {
+              "city": "Ostrava",
               "probes": 2
             },
             {
@@ -772,6 +780,10 @@
               "probes": 1
             },
             {
+              "city": "Pribram",
+              "probes": 1
+            },
+            {
               "city": "Stenovice",
               "probes": 1
             },
@@ -781,16 +793,20 @@
             }
           ],
           "asns": 24,
-          "eyeball": 15
+          "eyeball": 14
         },
         {
           "cc": "EE",
-          "probes": 30,
+          "probes": 29,
           "cities": 4,
           "city_list": [
             {
               "city": "Tallinn",
-              "probes": 27
+              "probes": 25
+            },
+            {
+              "city": "Tartu",
+              "probes": 2
             },
             {
               "city": "Johvi",
@@ -799,23 +815,19 @@
             {
               "city": "Palamuse",
               "probes": 1
-            },
-            {
-              "city": "Tartu",
-              "probes": 1
             }
           ],
           "asns": 16,
-          "eyeball": 10
+          "eyeball": 11
         },
         {
           "cc": "IE",
-          "probes": 30,
-          "cities": 5,
+          "probes": 28,
+          "cities": 4,
           "city_list": [
             {
               "city": "Dublin",
-              "probes": 26
+              "probes": 25
             },
             {
               "city": "Clonakilty",
@@ -828,23 +840,19 @@
             {
               "city": "Tallaght",
               "probes": 1
-            },
-            {
-              "city": "Waterford",
-              "probes": 1
             }
           ],
-          "asns": 17,
+          "asns": 15,
           "eyeball": 5
         },
         {
           "cc": "DK",
-          "probes": 28,
-          "cities": 11,
+          "probes": 27,
+          "cities": 9,
           "city_list": [
             {
               "city": "Copenhagen",
-              "probes": 15
+              "probes": 16
             },
             {
               "city": "Arhus",
@@ -863,14 +871,6 @@
               "probes": 1
             },
             {
-              "city": "Kalundborg",
-              "probes": 1
-            },
-            {
-              "city": "Klinteby Frihed",
-              "probes": 1
-            },
-            {
               "city": "Kolding",
               "probes": 1
             },
@@ -881,30 +881,34 @@
             {
               "city": "Skjern",
               "probes": 1
+            },
+            {
+              "city": "Thisted",
+              "probes": 1
             }
           ],
           "asns": 13,
-          "eyeball": 21
+          "eyeball": 20
         },
         {
           "cc": "UA",
-          "probes": 27,
+          "probes": 26,
           "cities": 11,
           "city_list": [
             {
               "city": "Kyiv",
-              "probes": 13
+              "probes": 12
             },
             {
               "city": "Odesa",
               "probes": 3
             },
             {
-              "city": "Khmelnytskyi",
+              "city": "Dnipro",
               "probes": 2
             },
             {
-              "city": "Lviv",
+              "city": "Khmelnytskyi",
               "probes": 2
             },
             {
@@ -916,10 +920,6 @@
               "probes": 1
             },
             {
-              "city": "Dnipro",
-              "probes": 1
-            },
-            {
               "city": "Dolynska",
               "probes": 1
             },
@@ -928,16 +928,20 @@
               "probes": 1
             },
             {
+              "city": "Lviv",
+              "probes": 1
+            },
+            {
               "city": "Rivne",
               "probes": 1
             }
           ],
-          "asns": 23,
-          "eyeball": 8
+          "asns": 22,
+          "eyeball": 9
         },
         {
           "cc": "BE",
-          "probes": 22,
+          "probes": 23,
           "cities": 13,
           "city_list": [
             {
@@ -946,7 +950,7 @@
             },
             {
               "city": "Antwerp",
-              "probes": 3
+              "probes": 4
             },
             {
               "city": "Beringen",
@@ -981,7 +985,7 @@
               "probes": 1
             }
           ],
-          "asns": 13,
+          "asns": 12,
           "eyeball": 16
         },
         {
@@ -999,7 +1003,7 @@
             }
           ],
           "asns": 13,
-          "eyeball": 1
+          "eyeball": 2
         },
         {
           "cc": "LV",
@@ -1012,16 +1016,16 @@
             }
           ],
           "asns": 13,
-          "eyeball": 10
+          "eyeball": 9
         },
         {
           "cc": "SK",
-          "probes": 19,
+          "probes": 20,
           "cities": 5,
           "city_list": [
             {
               "city": "Bratislava",
-              "probes": 14
+              "probes": 15
             },
             {
               "city": "Zvolen",
@@ -1041,133 +1045,16 @@
             }
           ],
           "asns": 9,
-          "eyeball": 9
-        },
-        {
-          "cc": "MD",
-          "probes": 18,
-          "cities": 2,
-          "city_list": [
-            {
-              "city": "Chisinau",
-              "probes": 17
-            },
-            {
-              "city": "Tiraspol",
-              "probes": 1
-            }
-          ],
-          "asns": 5,
-          "eyeball": 1
-        },
-        {
-          "cc": "HU",
-          "probes": 17,
-          "cities": 5,
-          "city_list": [
-            {
-              "city": "Budapest",
-              "probes": 12
-            },
-            {
-              "city": "Nyiregyhaza",
-              "probes": 2
-            },
-            {
-              "city": "Bikal",
-              "probes": 1
-            },
-            {
-              "city": "Debrecen",
-              "probes": 1
-            },
-            {
-              "city": "Gyor",
-              "probes": 1
-            }
-          ],
-          "asns": 9,
-          "eyeball": 4
-        },
-        {
-          "cc": "HR",
-          "probes": 14,
-          "cities": 5,
-          "city_list": [
-            {
-              "city": "Zagreb",
-              "probes": 9
-            },
-            {
-              "city": "Sisak",
-              "probes": 2
-            },
-            {
-              "city": "Karlovac",
-              "probes": 1
-            },
-            {
-              "city": "Osijek",
-              "probes": 1
-            },
-            {
-              "city": "Virovitica",
-              "probes": 1
-            }
-          ],
-          "asns": 10,
           "eyeball": 10
         },
         {
-          "cc": "RS",
-          "probes": 14,
-          "cities": 2,
-          "city_list": [
-            {
-              "city": "Belgrade",
-              "probes": 13
-            },
-            {
-              "city": "Paracin",
-              "probes": 1
-            }
-          ],
-          "asns": 6,
-          "eyeball": 2
-        },
-        {
-          "cc": "BY",
-          "probes": 13,
-          "cities": 4,
-          "city_list": [
-            {
-              "city": "Minsk",
-              "probes": 10
-            },
-            {
-              "city": "Brest",
-              "probes": 1
-            },
-            {
-              "city": "Homyel'",
-              "probes": 1
-            },
-            {
-              "city": "Kastsyukovichy",
-              "probes": 1
-            }
-          ],
-          "asns": 8,
-          "eyeball": 8
-        },
-        {
           "cc": "GR",
-          "probes": 13,
+          "probes": 15,
           "cities": 4,
           "city_list": [
             {
               "city": "Athens",
-              "probes": 8
+              "probes": 10
             },
             {
               "city": "Thessaloniki",
@@ -1182,21 +1069,139 @@
               "probes": 1
             }
           ],
-          "asns": 12,
+          "asns": 13,
           "eyeball": 4
         },
         {
-          "cc": "AL",
-          "probes": 11,
+          "cc": "HR",
+          "probes": 15,
+          "cities": 5,
+          "city_list": [
+            {
+              "city": "Zagreb",
+              "probes": 9
+            },
+            {
+              "city": "Sisak",
+              "probes": 3
+            },
+            {
+              "city": "Bjelovar",
+              "probes": 1
+            },
+            {
+              "city": "Karlovac",
+              "probes": 1
+            },
+            {
+              "city": "Osijek",
+              "probes": 1
+            }
+          ],
+          "asns": 10,
+          "eyeball": 11
+        },
+        {
+          "cc": "HU",
+          "probes": 15,
+          "cities": 3,
+          "city_list": [
+            {
+              "city": "Budapest",
+              "probes": 12
+            },
+            {
+              "city": "Nyiregyhaza",
+              "probes": 2
+            },
+            {
+              "city": "Gyor",
+              "probes": 1
+            }
+          ],
+          "asns": 9,
+          "eyeball": 2
+        },
+        {
+          "cc": "MD",
+          "probes": 14,
           "cities": 1,
+          "city_list": [
+            {
+              "city": "Chisinau",
+              "probes": 14
+            }
+          ],
+          "asns": 3,
+          "eyeball": 1
+        },
+        {
+          "cc": "BY",
+          "probes": 13,
+          "cities": 3,
+          "city_list": [
+            {
+              "city": "Minsk",
+              "probes": 11
+            },
+            {
+              "city": "Brest",
+              "probes": 1
+            },
+            {
+              "city": "Kastsyukovichy",
+              "probes": 1
+            }
+          ],
+          "asns": 8,
+          "eyeball": 8
+        },
+        {
+          "cc": "RS",
+          "probes": 13,
+          "cities": 2,
+          "city_list": [
+            {
+              "city": "Belgrade",
+              "probes": 12
+            },
+            {
+              "city": "Paracin",
+              "probes": 1
+            }
+          ],
+          "asns": 6,
+          "eyeball": 3
+        },
+        {
+          "cc": "AL",
+          "probes": 12,
+          "cities": 2,
           "city_list": [
             {
               "city": "Tirana",
               "probes": 11
+            },
+            {
+              "city": "Kukes",
+              "probes": 1
+            }
+          ],
+          "asns": 7,
+          "eyeball": 3
+        },
+        {
+          "cc": "IS",
+          "probes": 7,
+          "cities": 1,
+          "city_list": [
+            {
+              "city": "Reykjavik",
+              "probes": 7
             }
           ],
           "asns": 6,
-          "eyeball": 2
+          "eyeball": 1
         },
         {
           "cc": "LU",
@@ -1208,7 +1213,7 @@
               "probes": 7
             }
           ],
-          "asns": 4,
+          "asns": 3,
           "eyeball": 2
         },
         {
@@ -1226,25 +1231,46 @@
             }
           ],
           "asns": 4,
-          "eyeball": 1
+          "eyeball": 2
         },
         {
-          "cc": "IS",
-          "probes": 6,
-          "cities": 1,
+          "cc": "SI",
+          "probes": 5,
+          "cities": 2,
           "city_list": [
             {
-              "city": "Reykjavik",
-              "probes": 6
+              "city": "Maribor",
+              "probes": 4
+            },
+            {
+              "city": "Ljubljana",
+              "probes": 1
             }
           ],
-          "asns": 5,
+          "asns": 3,
+          "eyeball": 0
+        },
+        {
+          "cc": "CY",
+          "probes": 4,
+          "cities": 2,
+          "city_list": [
+            {
+              "city": "Larnaca",
+              "probes": 2
+            },
+            {
+              "city": "Nicosia",
+              "probes": 2
+            }
+          ],
+          "asns": 4,
           "eyeball": 1
         },
         {
           "cc": "MT",
-          "probes": 5,
-          "cities": 5,
+          "probes": 4,
+          "cities": 4,
           "city_list": [
             {
               "city": "Birkirkara",
@@ -1259,66 +1285,28 @@
               "probes": 1
             },
             {
-              "city": "San Pawl il-Bahar",
-              "probes": 1
-            },
-            {
               "city": "Valletta",
               "probes": 1
             }
           ],
-          "asns": 3,
-          "eyeball": 4
-        },
-        {
-          "cc": "SI",
-          "probes": 5,
-          "cities": 2,
-          "city_list": [
-            {
-              "city": "Maribor",
-              "probes": 3
-            },
-            {
-              "city": "Ljubljana",
-              "probes": 2
-            }
-          ],
-          "asns": 4,
-          "eyeball": 0
+          "asns": 2,
+          "eyeball": 3
         },
         {
           "cc": "BA",
-          "probes": 4,
+          "probes": 3,
           "cities": 2,
           "city_list": [
-            {
-              "city": "Novi Travnik",
-              "probes": 2
-            },
             {
               "city": "Sarajevo",
               "probes": 2
-            }
-          ],
-          "asns": 3,
-          "eyeball": 1
-        },
-        {
-          "cc": "CY",
-          "probes": 4,
-          "cities": 2,
-          "city_list": [
-            {
-              "city": "Larnaca",
-              "probes": 3
             },
             {
-              "city": "Nicosia",
+              "city": "Novi Travnik",
               "probes": 1
             }
           ],
-          "asns": 4,
+          "asns": 3,
           "eyeball": 1
         },
         {
@@ -1339,69 +1327,69 @@
     {
       "code": "NA",
       "name": "North America",
-      "probes": 1309,
+      "probes": 1317,
       "countries": [
         {
           "cc": "US",
-          "probes": 1117,
-          "cities": 238,
+          "probes": 1121,
+          "cities": 237,
           "city_list": [
             {
               "city": "Los Angeles",
-              "probes": 152
+              "probes": 147
             },
             {
               "city": "New York",
-              "probes": 67
+              "probes": 65
             },
             {
               "city": "Chicago",
-              "probes": 55
+              "probes": 59
             },
             {
               "city": "Ashburn",
               "probes": 50
             },
             {
-              "city": "Dallas",
+              "city": "Kansas City",
               "probes": 48
             },
             {
-              "city": "Kansas City",
+              "city": "Buffalo",
               "probes": 47
             },
             {
-              "city": "Buffalo",
-              "probes": 41
+              "city": "Dallas",
+              "probes": 47
             },
             {
               "city": "San Jose",
-              "probes": 39
+              "probes": 38
             },
             {
               "city": "Miami",
-              "probes": 37
+              "probes": 36
             },
             {
               "city": "Seattle",
-              "probes": 28
+              "probes": 29
             }
           ],
-          "asns": 301,
-          "eyeball": 293
+          "asns": 299,
+          "eyeball": 335
         },
         {
           "cc": "CA",
-          "probes": 158,
-          "cities": 26,
+          "probes": 162,
+          "cities": 27,
           "city_list": [
             {
               "city": "Toronto",
-              "probes": 55
+              "probes": 56
             },
             {
               "city": "Montreal",
-              "probes": 41
+              "probes": 39
             },
             {
               "city": "Saint-Laurent",
@@ -1409,35 +1397,35 @@
             },
             {
               "city": "Vancouver",
-              "probes": 9
+              "probes": 11
             },
             {
               "city": "Calgary",
               "probes": 8
             },
             {
-              "city": "Kitchener",
-              "probes": 4
-            },
-            {
-              "city": "Victoria",
-              "probes": 4
-            },
-            {
               "city": "Edmonton",
+              "probes": 8
+            },
+            {
+              "city": "Kitchener",
               "probes": 3
             },
             {
-              "city": "Ottawa",
+              "city": "Victoria",
               "probes": 3
             },
             {
               "city": "Markham",
               "probes": 2
+            },
+            {
+              "city": "Ottawa",
+              "probes": 2
             }
           ],
-          "asns": 51,
-          "eyeball": 44
+          "asns": 50,
+          "eyeball": 55
         },
         {
           "cc": "MX",
@@ -1474,7 +1462,7 @@
             }
           ],
           "asns": 15,
-          "eyeball": 6
+          "eyeball": 8
         },
         {
           "cc": "CR",
@@ -1491,7 +1479,7 @@
             }
           ],
           "asns": 6,
-          "eyeball": 4
+          "eyeball": 5
         },
         {
           "cc": "PA",
@@ -1511,37 +1499,33 @@
     {
       "code": "AS",
       "name": "Asia",
-      "probes": 1170,
+      "probes": 1185,
       "countries": [
         {
           "cc": "SG",
-          "probes": 174,
+          "probes": 172,
           "cities": 1,
           "city_list": [
             {
               "city": "Singapore",
-              "probes": 174
+              "probes": 172
             }
           ],
-          "asns": 68,
-          "eyeball": 11
+          "asns": 67,
+          "eyeball": 13
         },
         {
           "cc": "JP",
-          "probes": 157,
-          "cities": 8,
+          "probes": 164,
+          "cities": 10,
           "city_list": [
             {
               "city": "Tokyo",
-              "probes": 137
+              "probes": 142
             },
             {
               "city": "Osaka",
-              "probes": 13
-            },
-            {
-              "city": "Kyoto",
-              "probes": 2
+              "probes": 14
             },
             {
               "city": "Fukuoka",
@@ -1549,6 +1533,14 @@
             },
             {
               "city": "Hamamatsu",
+              "probes": 1
+            },
+            {
+              "city": "Ibaraki",
+              "probes": 1
+            },
+            {
+              "city": "Kyoto",
               "probes": 1
             },
             {
@@ -1562,47 +1554,51 @@
             {
               "city": "Toyohashi",
               "probes": 1
+            },
+            {
+              "city": "Yokohama",
+              "probes": 1
             }
           ],
-          "asns": 59,
-          "eyeball": 16
+          "asns": 65,
+          "eyeball": 20
         },
         {
           "cc": "HK",
-          "probes": 121,
+          "probes": 120,
           "cities": 2,
           "city_list": [
             {
               "city": "Hong Kong",
-              "probes": 117
+              "probes": 115
             },
             {
               "city": "Tsuen Wan",
-              "probes": 4
+              "probes": 5
             }
           ],
-          "asns": 58,
-          "eyeball": 15
+          "asns": 60,
+          "eyeball": 13
         },
         {
           "cc": "ID",
-          "probes": 115,
-          "cities": 31,
+          "probes": 117,
+          "cities": 36,
           "city_list": [
             {
               "city": "Jakarta",
-              "probes": 49
+              "probes": 47
             },
             {
               "city": "Yogyakarta",
               "probes": 8
             },
             {
-              "city": "Surabaya",
+              "city": "Denpasar",
               "probes": 7
             },
             {
-              "city": "Denpasar",
+              "city": "Surabaya",
               "probes": 6
             },
             {
@@ -1610,19 +1606,19 @@
               "probes": 5
             },
             {
-              "city": "Malang",
-              "probes": 5
-            },
-            {
               "city": "Pati",
               "probes": 4
+            },
+            {
+              "city": "Bogor",
+              "probes": 3
             },
             {
               "city": "Cikarang",
               "probes": 3
             },
             {
-              "city": "Semarang",
+              "city": "Malang",
               "probes": 3
             },
             {
@@ -1630,8 +1626,8 @@
               "probes": 2
             }
           ],
-          "asns": 72,
-          "eyeball": 84
+          "asns": 71,
+          "eyeball": 85
         },
         {
           "cc": "IN",
@@ -1651,19 +1647,23 @@
               "probes": 8
             },
             {
-              "city": "Delhi",
-              "probes": 7
-            },
-            {
               "city": "Chennai",
               "probes": 4
+            },
+            {
+              "city": "Delhi",
+              "probes": 4
+            },
+            {
+              "city": "Agra",
+              "probes": 2
             },
             {
               "city": "Aizawl",
               "probes": 2
             },
             {
-              "city": "Kanayannur",
+              "city": "Jalandhar",
               "probes": 2
             },
             {
@@ -1671,135 +1671,86 @@
               "probes": 2
             },
             {
-              "city": "Prayagraj",
-              "probes": 2
-            },
-            {
-              "city": "Agra",
-              "probes": 1
-            }
-          ],
-          "asns": 39,
-          "eyeball": 36
-        },
-        {
-          "cc": "CN",
-          "probes": 62,
-          "cities": 25,
-          "city_list": [
-            {
-              "city": "Beijing",
-              "probes": 11
-            },
-            {
-              "city": "Shanghai",
-              "probes": 8
-            },
-            {
-              "city": "Guangzhou",
-              "probes": 6
-            },
-            {
-              "city": "Chengdu",
-              "probes": 5
-            },
-            {
-              "city": "Wuhan",
-              "probes": 4
-            },
-            {
-              "city": "Nanjing",
-              "probes": 3
-            },
-            {
-              "city": "Shenzhen",
-              "probes": 3
-            },
-            {
-              "city": "Changsha",
-              "probes": 2
-            },
-            {
-              "city": "Guilin",
-              "probes": 2
-            },
-            {
-              "city": "Wuxi",
+              "city": "Nedumbassery",
               "probes": 2
             }
           ],
-          "asns": 24,
-          "eyeball": 29
+          "asns": 38,
+          "eyeball": 39
         },
         {
           "cc": "TH",
-          "probes": 62,
-          "cities": 23,
+          "probes": 68,
+          "cities": 26,
           "city_list": [
             {
               "city": "Bangkok",
-              "probes": 32
-            },
-            {
-              "city": "Ubon Ratchathani",
-              "probes": 4
+              "probes": 31
             },
             {
               "city": "Chiang Mai",
-              "probes": 3
+              "probes": 5
             },
             {
               "city": "Nakhon Ratchasima",
-              "probes": 3
+              "probes": 4
+            },
+            {
+              "city": "Ban I Chang",
+              "probes": 2
+            },
+            {
+              "city": "Chon Buri",
+              "probes": 2
+            },
+            {
+              "city": "Hat Yai",
+              "probes": 2
+            },
+            {
+              "city": "Phitsanulok",
+              "probes": 2
             },
             {
               "city": "Phuket",
               "probes": 2
             },
             {
-              "city": "Bang Khae",
+              "city": "Chiang Rai",
               "probes": 1
             },
             {
-              "city": "Bueng Kan",
-              "probes": 1
-            },
-            {
-              "city": "Chachoengsao",
-              "probes": 1
-            },
-            {
-              "city": "Chok Chai",
-              "probes": 1
-            },
-            {
-              "city": "Chon Buri",
+              "city": "Chumphon",
               "probes": 1
             }
           ],
-          "asns": 22,
-          "eyeball": 46
+          "asns": 21,
+          "eyeball": 54
         },
         {
           "cc": "TW",
           "probes": 61,
-          "cities": 7,
+          "cities": 8,
           "city_list": [
             {
               "city": "Taipei",
-              "probes": 41
+              "probes": 42
             },
             {
               "city": "Taichung",
-              "probes": 12
+              "probes": 11
             },
             {
               "city": "Tainan",
-              "probes": 3
+              "probes": 2
             },
             {
               "city": "Yilan",
               "probes": 2
+            },
+            {
+              "city": "Hsinchu",
+              "probes": 1
             },
             {
               "city": "Kaohsiung",
@@ -1814,17 +1765,66 @@
               "probes": 1
             }
           ],
-          "asns": 32,
-          "eyeball": 34
+          "asns": 33,
+          "eyeball": 33
+        },
+        {
+          "cc": "CN",
+          "probes": 60,
+          "cities": 24,
+          "city_list": [
+            {
+              "city": "Shanghai",
+              "probes": 9
+            },
+            {
+              "city": "Beijing",
+              "probes": 8
+            },
+            {
+              "city": "Guangzhou",
+              "probes": 7
+            },
+            {
+              "city": "Chengdu",
+              "probes": 5
+            },
+            {
+              "city": "Changsha",
+              "probes": 3
+            },
+            {
+              "city": "Nanjing",
+              "probes": 3
+            },
+            {
+              "city": "Wuhan",
+              "probes": 3
+            },
+            {
+              "city": "Chongqing",
+              "probes": 2
+            },
+            {
+              "city": "Guilin",
+              "probes": 2
+            },
+            {
+              "city": "Nanning",
+              "probes": 2
+            }
+          ],
+          "asns": 25,
+          "eyeball": 32
         },
         {
           "cc": "KR",
           "probes": 42,
-          "cities": 6,
+          "cities": 7,
           "city_list": [
             {
               "city": "Seoul",
-              "probes": 31
+              "probes": 30
             },
             {
               "city": "Chuncheon",
@@ -1833,6 +1833,10 @@
             {
               "city": "Suwon",
               "probes": 2
+            },
+            {
+              "city": "Busan",
+              "probes": 1
             },
             {
               "city": "Cheonan",
@@ -1851,17 +1855,83 @@
           "eyeball": 14
         },
         {
-          "cc": "TR",
+          "cc": "MY",
           "probes": 42,
-          "cities": 7,
+          "cities": 9,
+          "city_list": [
+            {
+              "city": "Kuala Lumpur",
+              "probes": 16
+            },
+            {
+              "city": "Cyberjaya",
+              "probes": 11
+            },
+            {
+              "city": "Johor Bahru",
+              "probes": 4
+            },
+            {
+              "city": "Kota Kinabalu",
+              "probes": 3
+            },
+            {
+              "city": "Kuching",
+              "probes": 3
+            },
+            {
+              "city": "Kuantan",
+              "probes": 2
+            },
+            {
+              "city": "Petaling Jaya",
+              "probes": 1
+            },
+            {
+              "city": "Sepang",
+              "probes": 1
+            },
+            {
+              "city": "Seremban",
+              "probes": 1
+            }
+          ],
+          "asns": 14,
+          "eyeball": 19
+        },
+        {
+          "cc": "VN",
+          "probes": 41,
+          "cities": 3,
+          "city_list": [
+            {
+              "city": "Ho Chi Minh City",
+              "probes": 27
+            },
+            {
+              "city": "Hanoi",
+              "probes": 13
+            },
+            {
+              "city": "Thi Tran Dong Trieu",
+              "probes": 1
+            }
+          ],
+          "asns": 24,
+          "eyeball": 21
+        },
+        {
+          "cc": "TR",
+          "probes": 40,
+          "cities": 8,
           "city_list": [
             {
               "city": "Istanbul",
-              "probes": 33
+              "probes": 31
             },
             {
               "city": "Ankara",
-              "probes": 3
+              "probes": 2
             },
             {
               "city": "Denizli",
@@ -1880,94 +1950,28 @@
               "probes": 1
             },
             {
+              "city": "Sancaktepe",
+              "probes": 1
+            },
+            {
               "city": "Trabzon",
               "probes": 1
             }
           ],
-          "asns": 29,
+          "asns": 27,
           "eyeball": 15
         },
         {
-          "cc": "MY",
-          "probes": 39,
-          "cities": 9,
-          "city_list": [
-            {
-              "city": "Kuala Lumpur",
-              "probes": 17
-            },
-            {
-              "city": "Cyberjaya",
-              "probes": 11
-            },
-            {
-              "city": "Kuching",
-              "probes": 3
-            },
-            {
-              "city": "Johor Bahru",
-              "probes": 2
-            },
-            {
-              "city": "Kota Kinabalu",
-              "probes": 2
-            },
-            {
-              "city": "Malacca",
-              "probes": 1
-            },
-            {
-              "city": "Muar",
-              "probes": 1
-            },
-            {
-              "city": "Petaling Jaya",
-              "probes": 1
-            },
-            {
-              "city": "Sepang",
-              "probes": 1
-            }
-          ],
-          "asns": 13,
-          "eyeball": 17
-        },
-        {
-          "cc": "VN",
-          "probes": 38,
-          "cities": 4,
-          "city_list": [
-            {
-              "city": "Ho Chi Minh City",
-              "probes": 24
-            },
-            {
-              "city": "Hanoi",
-              "probes": 12
-            },
-            {
-              "city": "Thanh Hoa",
-              "probes": 1
-            },
-            {
-              "city": "Thi Tran Dong Trieu",
-              "probes": 1
-            }
-          ],
-          "asns": 23,
-          "eyeball": 19
-        },
-        {
           "cc": "BD",
-          "probes": 26,
-          "cities": 6,
+          "probes": 28,
+          "cities": 7,
           "city_list": [
             {
               "city": "Dhaka",
-              "probes": 20
+              "probes": 21
             },
             {
-              "city": "Gazipur",
+              "city": "Khulna",
               "probes": 2
             },
             {
@@ -1975,36 +1979,40 @@
               "probes": 1
             },
             {
-              "city": "Jessore",
+              "city": "Gazipur",
               "probes": 1
             },
             {
-              "city": "Khulna",
+              "city": "Jessore",
               "probes": 1
             },
             {
               "city": "Natore",
               "probes": 1
+            },
+            {
+              "city": "Tangail",
+              "probes": 1
             }
           ],
-          "asns": 17,
-          "eyeball": 7
+          "asns": 19,
+          "eyeball": 9
         },
         {
           "cc": "KZ",
-          "probes": 21,
+          "probes": 20,
           "cities": 6,
           "city_list": [
             {
               "city": "Almaty",
-              "probes": 16
-            },
-            {
-              "city": "Aktau",
-              "probes": 1
+              "probes": 14
             },
             {
               "city": "Astana",
+              "probes": 2
+            },
+            {
+              "city": "Aktau",
               "probes": 1
             },
             {
@@ -2026,39 +2034,35 @@
         {
           "cc": "IL",
           "probes": 16,
-          "cities": 2,
+          "cities": 1,
           "city_list": [
             {
               "city": "Tel Aviv",
-              "probes": 15
-            },
-            {
-              "city": "Jerusalem",
-              "probes": 1
+              "probes": 16
             }
           ],
-          "asns": 13,
+          "asns": 11,
           "eyeball": 2
         },
         {
           "cc": "PH",
-          "probes": 15,
-          "cities": 6,
+          "probes": 16,
+          "cities": 8,
           "city_list": [
             {
               "city": "Manila",
-              "probes": 4
+              "probes": 5
             },
             {
               "city": "Quezon City",
-              "probes": 4
-            },
-            {
-              "city": "Cebu City",
               "probes": 3
             },
             {
               "city": "Angeles City",
+              "probes": 2
+            },
+            {
+              "city": "Cebu City",
               "probes": 2
             },
             {
@@ -2068,39 +2072,18 @@
             {
               "city": "Calamba",
               "probes": 1
+            },
+            {
+              "city": "Ormoc",
+              "probes": 1
+            },
+            {
+              "city": "Taguig",
+              "probes": 1
             }
           ],
           "asns": 10,
-          "eyeball": 9
-        },
-        {
-          "cc": "PK",
-          "probes": 12,
-          "cities": 5,
-          "city_list": [
-            {
-              "city": "Islamabad",
-              "probes": 5
-            },
-            {
-              "city": "Lahore",
-              "probes": 3
-            },
-            {
-              "city": "Karachi",
-              "probes": 2
-            },
-            {
-              "city": "Arifwala",
-              "probes": 1
-            },
-            {
-              "city": "Faisalabad",
-              "probes": 1
-            }
-          ],
-          "asns": 9,
-          "eyeball": 7
+          "eyeball": 10
         },
         {
           "cc": "AE",
@@ -2124,21 +2107,21 @@
           "eyeball": 3
         },
         {
-          "cc": "AM",
-          "probes": 9,
+          "cc": "IR",
+          "probes": 11,
           "cities": 2,
           "city_list": [
             {
-              "city": "Yerevan",
-              "probes": 8
+              "city": "Tehran",
+              "probes": 10
             },
             {
-              "city": "Armavir",
+              "city": "Tabriz",
               "probes": 1
             }
           ],
-          "asns": 6,
-          "eyeball": 4
+          "asns": 10,
+          "eyeball": 6
         },
         {
           "cc": "AZ",
@@ -2158,16 +2141,49 @@
           "eyeball": 4
         },
         {
-          "cc": "IR",
+          "cc": "PK",
           "probes": 9,
-          "cities": 1,
+          "cities": 5,
           "city_list": [
             {
-              "city": "Tehran",
-              "probes": 9
+              "city": "Islamabad",
+              "probes": 3
+            },
+            {
+              "city": "Karachi",
+              "probes": 2
+            },
+            {
+              "city": "Lahore",
+              "probes": 2
+            },
+            {
+              "city": "Arifwala",
+              "probes": 1
+            },
+            {
+              "city": "Faisalabad",
+              "probes": 1
             }
           ],
-          "asns": 8,
+          "asns": 7,
+          "eyeball": 5
+        },
+        {
+          "cc": "AM",
+          "probes": 8,
+          "cities": 2,
+          "city_list": [
+            {
+              "city": "Yerevan",
+              "probes": 7
+            },
+            {
+              "city": "Armavir",
+              "probes": 1
+            }
+          ],
+          "asns": 6,
           "eyeball": 4
         },
         {
@@ -2218,46 +2234,50 @@
               "probes": 4
             }
           ],
-          "asns": 3,
-          "eyeball": 2
-        },
-        {
-          "cc": "BH",
-          "probes": 3,
-          "cities": 1,
-          "city_list": [
-            {
-              "city": "Manama",
-              "probes": 3
-            }
-          ],
-          "asns": 2,
+          "asns": 4,
           "eyeball": 2
         },
         {
           "cc": "KH",
-          "probes": 3,
+          "probes": 4,
           "cities": 1,
           "city_list": [
             {
               "city": "Phnom Penh",
-              "probes": 3
+              "probes": 4
             }
           ],
-          "asns": 3,
+          "asns": 4,
+          "eyeball": 3
+        },
+        {
+          "cc": "BH",
+          "probes": 3,
+          "cities": 2,
+          "city_list": [
+            {
+              "city": "Al Muharraq",
+              "probes": 2
+            },
+            {
+              "city": "Manama",
+              "probes": 1
+            }
+          ],
+          "asns": 2,
           "eyeball": 2
         },
         {
-          "cc": "MV",
+          "cc": "LA",
           "probes": 3,
           "cities": 1,
           "city_list": [
             {
-              "city": "Male",
+              "city": "Vientiane",
               "probes": 3
             }
           ],
-          "asns": 2,
+          "asns": 1,
           "eyeball": 3
         }
       ]
@@ -2265,12 +2285,12 @@
     {
       "code": "SA",
       "name": "South America",
-      "probes": 244,
+      "probes": 252,
       "countries": [
         {
           "cc": "BR",
-          "probes": 175,
-          "cities": 69,
+          "probes": 174,
+          "cities": 68,
           "city_list": [
             {
               "city": "Sao Paulo",
@@ -2278,7 +2298,7 @@
             },
             {
               "city": "Fortaleza",
-              "probes": 9
+              "probes": 8
             },
             {
               "city": "Campinas",
@@ -2301,25 +2321,25 @@
               "probes": 4
             },
             {
+              "city": "Teresina",
+              "probes": 4
+            },
+            {
               "city": "Campo Mourao",
               "probes": 3
             },
             {
-              "city": "Teresina",
-              "probes": 3
-            },
-            {
-              "city": "Vinhedo",
+              "city": "Osasco",
               "probes": 3
             }
           ],
-          "asns": 104,
-          "eyeball": 102
+          "asns": 103,
+          "eyeball": 100
         },
         {
           "cc": "CL",
-          "probes": 27,
-          "cities": 3,
+          "probes": 29,
+          "cities": 4,
           "city_list": [
             {
               "city": "Santiago",
@@ -2328,6 +2348,10 @@
             {
               "city": "Vina del Mar",
               "probes": 3
+            },
+            {
+              "city": "Coquimbo",
+              "probes": 2
             },
             {
               "city": "Curico",
@@ -2339,28 +2363,32 @@
         },
         {
           "cc": "AR",
-          "probes": 14,
-          "cities": 4,
+          "probes": 17,
+          "cities": 5,
           "city_list": [
             {
               "city": "Buenos Aires",
               "probes": 9
             },
             {
+              "city": "Santa Fe",
+              "probes": 3
+            },
+            {
               "city": "Cordoba",
               "probes": 2
             },
             {
-              "city": "Santa Fe",
+              "city": "La Plata",
               "probes": 2
             },
             {
-              "city": "La Plata",
+              "city": "Ciudad de Las Heras",
               "probes": 1
             }
           ],
-          "asns": 12,
-          "eyeball": 8
+          "asns": 14,
+          "eyeball": 11
         },
         {
           "cc": "PE",
@@ -2376,42 +2404,25 @@
           "eyeball": 2
         },
         {
-          "cc": "BO",
-          "probes": 6,
-          "cities": 2,
-          "city_list": [
-            {
-              "city": "La Paz",
-              "probes": 5
-            },
-            {
-              "city": "Santa Cruz de la Sierra",
-              "probes": 1
-            }
-          ],
-          "asns": 4,
-          "eyeball": 5
-        },
-        {
           "cc": "CO",
-          "probes": 6,
+          "probes": 7,
           "cities": 2,
           "city_list": [
             {
               "city": "Bogota",
-              "probes": 5
+              "probes": 6
             },
             {
               "city": "Medellin",
               "probes": 1
             }
           ],
-          "asns": 5,
+          "asns": 6,
           "eyeball": 0
         },
         {
           "cc": "EC",
-          "probes": 5,
+          "probes": 6,
           "cities": 3,
           "city_list": [
             {
@@ -2420,14 +2431,48 @@
             },
             {
               "city": "Cuenca",
-              "probes": 1
+              "probes": 2
             },
             {
               "city": "Guayaquil",
               "probes": 1
             }
           ],
-          "asns": 5,
+          "asns": 6,
+          "eyeball": 4
+        },
+        {
+          "cc": "BO",
+          "probes": 5,
+          "cities": 2,
+          "city_list": [
+            {
+              "city": "La Paz",
+              "probes": 4
+            },
+            {
+              "city": "Santa Cruz de la Sierra",
+              "probes": 1
+            }
+          ],
+          "asns": 4,
+          "eyeball": 4
+        },
+        {
+          "cc": "PY",
+          "probes": 3,
+          "cities": 2,
+          "city_list": [
+            {
+              "city": "Asuncion",
+              "probes": 2
+            },
+            {
+              "city": "Ciudad del Este",
+              "probes": 1
+            }
+          ],
+          "asns": 2,
           "eyeball": 3
         },
         {
@@ -2448,12 +2493,12 @@
     {
       "code": "OC",
       "name": "Oceania",
-      "probes": 138,
+      "probes": 130,
       "countries": [
         {
           "cc": "AU",
-          "probes": 103,
-          "cities": 11,
+          "probes": 101,
+          "cities": 10,
           "city_list": [
             {
               "city": "Sydney",
@@ -2465,14 +2510,14 @@
             },
             {
               "city": "Brisbane",
-              "probes": 8
-            },
-            {
-              "city": "Canberra",
-              "probes": 3
+              "probes": 6
             },
             {
               "city": "Perth",
+              "probes": 4
+            },
+            {
+              "city": "Canberra",
               "probes": 3
             },
             {
@@ -2492,33 +2537,25 @@
               "probes": 1
             },
             {
-              "city": "Launceston",
+              "city": "Mandurah",
               "probes": 1
             }
           ],
-          "asns": 40,
-          "eyeball": 32
+          "asns": 37,
+          "eyeball": 31
         },
         {
           "cc": "NZ",
-          "probes": 35,
-          "cities": 15,
+          "probes": 29,
+          "cities": 13,
           "city_list": [
             {
               "city": "Auckland",
-              "probes": 12
+              "probes": 10
             },
             {
               "city": "Christchurch",
               "probes": 4
-            },
-            {
-              "city": "Paraparaumu",
-              "probes": 3
-            },
-            {
-              "city": "Wellington",
-              "probes": 3
             },
             {
               "city": "Dunedin",
@@ -2526,6 +2563,14 @@
             },
             {
               "city": "Hamilton",
+              "probes": 2
+            },
+            {
+              "city": "Paraparaumu",
+              "probes": 2
+            },
+            {
+              "city": "Wellington",
               "probes": 2
             },
             {
@@ -2541,40 +2586,40 @@
               "probes": 1
             },
             {
-              "city": "Johnsonville",
+              "city": "Mosgiel",
               "probes": 1
             }
           ],
-          "asns": 12,
-          "eyeball": 19
+          "asns": 10,
+          "eyeball": 14
         }
       ]
     },
     {
       "code": "AF",
       "name": "Africa",
-      "probes": 62,
+      "probes": 64,
       "countries": [
         {
           "cc": "ZA",
-          "probes": 43,
+          "probes": 44,
           "cities": 8,
           "city_list": [
             {
               "city": "Johannesburg",
-              "probes": 25
+              "probes": 27
             },
             {
               "city": "Cape Town",
               "probes": 10
             },
             {
-              "city": "Durban",
+              "city": "Pretoria",
               "probes": 2
             },
             {
-              "city": "Pretoria",
-              "probes": 2
+              "city": "Durban",
+              "probes": 1
             },
             {
               "city": "Emalahleni",
@@ -2593,8 +2638,8 @@
               "probes": 1
             }
           ],
-          "asns": 33,
-          "eyeball": 13
+          "asns": 32,
+          "eyeball": 12
         },
         {
           "cc": "NG",
@@ -2611,16 +2656,20 @@
         },
         {
           "cc": "KE",
-          "probes": 5,
-          "cities": 1,
+          "probes": 6,
+          "cities": 2,
           "city_list": [
             {
               "city": "Nairobi",
               "probes": 5
+            },
+            {
+              "city": "Ruiru",
+              "probes": 1
             }
           ],
-          "asns": 5,
-          "eyeball": 5
+          "asns": 6,
+          "eyeball": 6
         },
         {
           "cc": "EG",
