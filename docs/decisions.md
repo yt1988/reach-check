@@ -104,3 +104,10 @@ code does; this says why, so that nobody re-runs an experiment that already fail
   this browser and our servers run alone, the legend, source and progress are hidden, and one line says for how long.
   The verdict, the result link (its `r` empty, `x` the minutes) and the card cover only what ran, and the Worker's
   preview titles carry the four `v_srv_*` verdicts. An allowance that can't be read keeps the old path.
+- **A country that leaves the list takes its built pages with it.** The build writes files, so a country removed from
+  `src/regions.json` left `public/<continent>/<cc>/` and its copy under every language reachable, listed by neither
+  the sitemap nor the navigation but still served. Each build now compares the page folders it owns — the continent
+  folders under `public/` and under each language — with the list, removes the folders the list no longer generates,
+  and reports them from `--check` so `npm test` fails rather than shipping an orphan. Only those folders are scanned;
+  `assets/`, `flags/` and `og/` are never touched. The navigation's country count comes from the same list instead of
+  a number written down once (86, stale once the list reached 87).

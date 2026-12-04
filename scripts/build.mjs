@@ -59,6 +59,36 @@ const pctOf = c => Math.round((c.eyeball / c.probes) * 100);
 // URL slugs, fixed for both tools (docs/regions.md): /<lang>/<continent>[/<country>]/
 const CONT_SLUG = { EU: "europe", NA: "north-america", AS: "asia", SA: "south-america", OC: "oceania", AF: "africa" };
 
+// A country that leaves src/regions.json takes its built page with it, but a page folder is not a file this build writes:
+// public/<continent>/<cc>/ and its copy under every language would stay reachable, unlisted in the sitemap. Each build
+// compares the folders it owns — the continent folders under public/ and under each language — with the list, reports
+// the extras (--check fails on them) and removes them when writing. Only those folders are touched: assets/, flags/,
+// og/ are never scanned.
+export async function staleRegionPages(regions, langs, { root = pub, remove = false } = {}) {
+  const want = new Set();
+  for (const [, slug] of langs) {
+    const base = pathOf(slug).slice(1);
+    for (const cont of regions.continents) {
+      const dir = base + CONT_SLUG[cont.code];
+      want.add(dir);
+      for (const c of cont.countries) want.add(dir + "/" + c.cc.toLowerCase());
+    }
+  }
+  const stale = [];
+  for (const [, slug] of langs) {
+    const base = pathOf(slug).slice(1);
+    // every slug a continent can have, so a continent that left the list is found too
+    for (const cont of Object.values(CONT_SLUG)) {
+      const dir = base + cont;
+      let entries; try { entries = await readdir(new URL(dir + "/", root), { withFileTypes: true }); } catch (e) { continue; }
+      if (!want.has(dir)) { stale.push(dir + "/"); continue; }
+      for (const e of entries) if (e.isDirectory() && !want.has(dir + "/" + e.name)) stale.push(dir + "/" + e.name + "/");
+    }
+  }
+  if (remove) for (const d of stale) await rm(new URL(d, root), { recursive: true, force: true });
+  return stale;
+}
+
 // Hand-written network notes (no Globalping inventory numbers on any page). Public reviews these five samples before
 // the remaining countries are written.
 const NOTES_FILE = JSON.parse(await readFile(new URL("regions-notes.json", src), "utf8"));
@@ -101,6 +131,7 @@ export async function build({ check = false } = {}) {
   const files = { ["assets/" + jsName]: js, ["assets/" + cssName]: css };
 
   const regions = JSON.parse(await readFile(new URL("regions.json", src), "utf8"));
+  const countryTotal = regions.continents.reduce((n, c) => n + c.countries.length, 0);
   const stringsName = {};
   for (const [lang, slug, locale] of langs) {
     const d = I[lang], T = k => { if (!(k in d)) throw new Error(`i18n/${lang}.mjs has no "${k}"`); return d[k]; };
@@ -247,7 +278,7 @@ export async function build({ check = false } = {}) {
         const crumbItems = [{ name: T("app_name"), href: base }, { name: cnameT, href: `${base}${CONT_SLUG[cont.code]}/` }, { name, href: base + tail }];
         files[pathOf(slug).slice(1) + tail + "index.html"] = render({ tail, title, desc, h1: fill(T("rg_h1"), { country: name }),
           intro: fill(T("rg_intro"), { country: name }), body, current: c.cc, crumbs: crumbItems,
-          ld: ldOf(title, SITE + base + tail, desc, crumbItems), filter: filterHTML("nav-all", 86),
+          ld: ldOf(title, SITE + base + tail, desc, crumbItems), filter: filterHTML("nav-all", countryTotal),
           data: { lang, paths, suffix: tail, slots: 5, countryName: name, locations: [{ country: c.cc, limit: 5 }] } });
         sitemapExtra.push({ tail, priority: c.probes >= 20 ? "0.7" : "0.5" });
       }
@@ -351,10 +382,12 @@ export async function build({ check = false } = {}) {
     if (cur !== body) stale.push(f);
   }
   const orphans = gen.filter(f => !(f in files));
-  if (check) return [...stale, ...orphans];
+  // page folders, not files, are stale when a country leaves the list; --check reports them, a build removes them
+  const staleRegions = await staleRegionPages(regions, langs, { remove: !check });
+  if (check) return [...stale, ...orphans, ...staleRegions];
   for (const f of stale) { await mkdir(new URL(".", new URL(f, pub)), { recursive: true }); await writeFile(new URL(f, pub), files[f]); }
   for (const f of orphans) await rm(new URL(f, pub));
-  return [...stale, ...orphans];
+  return [...stale, ...orphans, ...staleRegions];
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
