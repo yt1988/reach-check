@@ -36,7 +36,14 @@
       this.reason = reason;
     }
   };
-  var hasStream = (name) => typeof globalThis[name] === "function";
+  var root = (() => {
+    try {
+      return globalThis;
+    } catch (e) {
+      return window;
+    }
+  })();
+  var hasStream = (name) => typeof root[name] === "function";
   var tryFormat = (Ctor) => {
     try {
       new Ctor("deflate-raw");
@@ -47,8 +54,8 @@
   };
   var deflateOk;
   var inflateOk;
-  var canDeflate = () => deflateOk !== void 0 ? deflateOk : deflateOk = hasStream("CompressionStream") && tryFormat(globalThis.CompressionStream);
-  var canInflate = () => inflateOk !== void 0 ? inflateOk : inflateOk = hasStream("DecompressionStream") && tryFormat(globalThis.DecompressionStream);
+  var canDeflate = () => deflateOk !== void 0 ? deflateOk : deflateOk = hasStream("CompressionStream") && tryFormat(root.CompressionStream);
+  var canInflate = () => inflateOk !== void 0 ? inflateOk : inflateOk = hasStream("DecompressionStream") && tryFormat(root.DecompressionStream);
   var utf8 = (s) => new TextEncoder().encode(s);
   var text = (b) => new TextDecoder().decode(b);
   function b64u(bytes) {
@@ -125,7 +132,8 @@
   }
 
   // src/egress.js
-  function endpoints(name, doc = globalThis.document) {
+  var root2 = typeof globalThis !== "undefined" ? globalThis : window;
+  function endpoints(name, doc = root2.document) {
     const out = {};
     const el = doc && doc.querySelector ? doc.querySelector(`meta[name="${name}"]`) : null;
     const text2 = el && el.getAttribute("content") || "";
